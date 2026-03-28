@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#gridContainer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 720px;
+
+}
+
+.gridSquare {
+    border: 1px solid black;
+    width: 45px;
+    height: 45px;
+}
+
+.colored {
+    background-color: red;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 60px;
+}
